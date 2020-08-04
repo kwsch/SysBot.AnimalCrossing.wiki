@@ -7,12 +7,13 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 Do no share this token with other people, as it will allow them to run their own code on your bot account.
 Also make sure to set your bot to private, so that other people can't invite it to their own servers.
 * **Prefix**: Character before your message that indicates it's a command, default is `$`.
+* **RoleCustom**: Role ID of the role that is required for a user to have before they can use the bot. Leaving this empty will make it so no role is required.
 * **WrapAllItems**: Boolean indicating wether or not all items should be wrapped, default is yes since this makes `drop item` the first option, making the task more generic and faster.
 * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **AutoClean**: Indicates wether or not the items surrounding the player character should be picked up while idle. This may cause furniture close to the player character to be picked up when alone on the island.
 * **AllowClean**: Boolean indicating wether or not `$clean` can be used to pick up items surrounding the player character.
-* **Channels**: List of channel IDs in which commands may be used, leaving this empty causes commands to be usable in any channel.
-* **Users**: List of user IDs that are allowed to use commands, leaving this empty causes anyone to be able to use commands.
+* **Channels**: List of channel IDs in which commands may be used. Leaving this empty causes commands to be usable in any channel.
+* **Users**: List of user IDs that are allowed to use commands. Leaving this empty causes anyone to be able to use commands.
 * **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **IP**: The IP that should be connected to, you can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.
