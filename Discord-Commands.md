@@ -15,7 +15,8 @@ These commands require sudo permissions to be granted to the user through the [S
 * `$dropitem <request>`: Drops a custom item (or items).
   * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the item name.
   * Some configurations, like uses on tools, can't be changed within the confines of this bot, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
-  * A maximum of 7 items can be requested per message.
+  * A maximum of 7 items can be requested per message, to request multiple items just put a space between multiple itemhexes.
+    * Example: `$dropitem <itemHex> <itemHex> <itemHex>`
 * `$dropdiy <request>`: Drops a DIY recipe with the requested recipe ID(s).
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
   * A maximum of 7 DIYs can be requested per message.
