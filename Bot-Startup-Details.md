@@ -20,6 +20,7 @@ A: Either clone the repository and build the solution or follow [this visual gui
 ## General Usage
 For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
 
+* Make sure you are connected to the internet and that your gates are opened before running the bot.
 * Dock your joycons and disable all wireless controllers.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * You will need [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases) for the bot to connect to your Switch on port 6000.
