@@ -27,9 +27,9 @@ The following commands are used by the bot. The commands below assume that you h
 * `$info`: Displays general information about the bot.
 
 ### Item Module:
+* A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tools/acnh/codes/item-list/).  
 * `$lookup <itemName>`: Gets a list of items that contain the request string in English.
-  * A list of items with hexes and DIY IDs can also be found [here](https://mpql.net/tools/acnh/codes/item-list/).
-* `$lookuplang <language>`: <itemName>: Gets a list of items that contain the request string in a specified language.
+* `$lookuplang <language> <itemName>`: Gets a list of items that contain the request string in a specified language.
   * Language is provided in a 2 character abbreviation, here's a list of supported languages: 
      * English: `en`
      * Japanese: `jp`
