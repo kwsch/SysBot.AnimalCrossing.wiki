@@ -1,0 +1,17 @@
+When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will be created in the same folder, and look as follows: 
+![Config.json](https://i.imgur.com/5cnUPIZ.png)
+
+* **AcceptingCommands**: Boolean indicating wether or not your bot will accept commands, you will most likely want to leave this on `true`.
+* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord. 
+* **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
+Do no share this token with other people, as it will allow them to run their own code on your bot account.
+Also make sure to set your bot to private, so that other people can't invite it to their own servers.
+* **Prefix**: Character before your message that indicates it's a command, default is $.
+* **WrapAllItems**: Boolean indicating wether or not all items should be wrapped, default is yes since this makes `drop item` the first option, making the task more generic and faster.
+* **WrappingPaper**: Indicates which type of wrapping paper should be used.
+* **AutoClean**: Indicates wether or not the items surrounding the player character should be picked up while idle. This may cause furniture close to the player character to be picked up when alone on the island.
+* **AllowClean**: Boolean indicating wether or not `$clean` can be used to pick up items surrounding the player character.
+* **Channels**: List of channel IDs in which commands may be used, leaving this empty causes commands to be usable in any channel.
+* **Users**: List of user IDs that are allowed to use commands, leaving this empty causes anyone to be able to use commands.
+* **Sudo**: List of user IDs that are granted sudo access, allowing them to use certain moderative commands like `$setcode` and `$togglerequests`.
+* **IP**: The IP that should be connected to, you can find this by going to the Homebrew Menu on your Switch and pressing Y.
