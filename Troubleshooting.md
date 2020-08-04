@@ -33,4 +33,4 @@ Use a reliable connection. Windows 7 is known to have issues.
 ## I have read all of this, but nothing is working.  
 Make sure you have read the wiki thoroughly. Also make sure you have rebooted your Switch.  
 If these still don't resolve your issue, come to the ALM Discord linked on the repository.
-* Ask any Sysbot.AnimalCrossing questions in #sysbot-help.
+* Ask any Sysbot.AnimalCrossing questions in #sysbot-acnh-help.
