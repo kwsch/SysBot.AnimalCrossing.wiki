@@ -12,8 +12,12 @@ The following commands are used by the bot. The commands below assume that you h
   * This command may cause the bot to pick up furniture if they are alone on the island.
 * `$code`: Prints the Dodo Code for the island that was set using `$setcode`.
 * `$dropitem <request>`: Drops a custom item (or items).
-  * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the name of the item.
-  * Some configurations can't be changed within the confines of this bot yet, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
+  * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the item name.
+  * If you want stacked items, add the following before the 4 digit itemhex:
+    * Stack of 10: `090000<itemhex>`
+    * Stack of 30: `1D0000<itemhex>`
+    * Stack of 50: `310000<itemhex>`
+  * Some configurations, like uses on tools, can't be changed within the confines of this bot, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
   * A maximum of 7 items can be requested per message.
 * `$dropdiy <request>`: Drops a DIY recipe with the requested recipe ID(s).
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
