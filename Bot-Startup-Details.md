@@ -1,3 +1,5 @@
+**Read the [Troubleshooting](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Troubleshooting) section if you are having trouble running the program!**  
+
 _Q: Do I need custom firmware to run this?_  
 A: Yes.
 
