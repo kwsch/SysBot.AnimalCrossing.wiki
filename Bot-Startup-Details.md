@@ -1,17 +1,19 @@
-_Q: Do I need custom firmware to run this?_
+_Q: Do I need custom firmware to run this?_  
 A: Yes.
 
-_Q: Do I need a hackable Nintendo Switch to run this?_
+_Q: Do I need a hackable Nintendo Switch to run this?_  
 A: Yes.
 
-_Q: How do I know if my Nintendo Switch is hackable?_
+_Q: How do I know if my Nintendo Switch is hackable?_  
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
-_Q: What is the current recommended version of Atmosphère and sys-botbase I need?_
+_Q: What is the current recommended version of Atmosphère and sys-botbase I need?_  
 A: SysBot.NET has been extensively tested on Atmosphère 0.12.0 and sys-botbase 1.3.
 
-_Q: How do I install this?_
+_Q: How do I install this?_  
 A: Either clone the repository and build the solution or follow [this visual guide](https://imgur.com/a/RW4hvQV) to download the latest prebuilt commit.
+
+***
 
 ## General Usage
 For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
