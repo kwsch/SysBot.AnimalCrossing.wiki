@@ -6,7 +6,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
 Do no share this token with other people, as it will allow them to run their own code on your bot account.
 Also make sure to set your bot to private, so that other people can't invite it to their own servers.
-* **Prefix**: Character before your message that indicates it's a command, default is $.
+* **Prefix**: Character before your message that indicates it's a command, default is `$`.
 * **WrapAllItems**: Boolean indicating wether or not all items should be wrapped, default is yes since this makes `drop item` the first option, making the task more generic and faster.
 * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **AutoClean**: Indicates wether or not the items surrounding the player character should be picked up while idle. This may cause furniture close to the player character to be picked up when alone on the island.
