@@ -13,5 +13,5 @@ Also make sure to set your bot to private, so that other people can't invite it 
 * **AllowClean**: Boolean indicating wether or not `$clean` can be used to pick up items surrounding the player character.
 * **Channels**: List of channel IDs in which commands may be used, leaving this empty causes commands to be usable in any channel.
 * **Users**: List of user IDs that are allowed to use commands, leaving this empty causes anyone to be able to use commands.
-* **Sudo**: List of user IDs that are granted sudo access, allowing them to use certain moderative commands like `$setcode` and `$togglerequests`.
+* **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **IP**: The IP that should be connected to, you can find this by going to the Homebrew Menu on your Switch and pressing Y.
