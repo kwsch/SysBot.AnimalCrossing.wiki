@@ -7,7 +7,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 Do no share this token with other people, as it will allow them to run their own code on your bot account.
 Also make sure to set your bot to private, so that other people can't invite it to their own servers.
 * **Prefix**: Character before your message that indicates it's a command, default is `$`.
-* **RoleCustom**: Role ID of the role that is required for a user to have before they can use the bot. Leaving this empty will make it so no role is required.
+* **RoleCustom**: Role name of the role that is required for a user to have before they can use the bot. Leaving this empty will make it so no role is required.
 * **Channels**: List of channel IDs in which commands may be used. Leaving this empty causes commands to be usable in any channel.
 * **Users**: List of user IDs that are allowed to use commands. Leaving this empty causes anyone to be able to use commands.
 * **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
