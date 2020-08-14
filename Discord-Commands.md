@@ -50,5 +50,7 @@ A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tool
   * If an item has multiple fields to customize, for example beds with differently colored frame and bedding, sum the numbers of each customization option you chose.
 
 ### Recipe Module
-* `$recipe <recipeName>`: Look up DIY hexIDs. 
+* `$recipe <recipeName>`: Gets a list of DIYs that contain the request string in English.
   * Almost identical in function to `$lookup`, but for DIYs.
+* `$recipelang <recipeName>`: Gets a list of DIYs that contain the request string in a specified language.
+  * Same languages are supported as `$lookuplang`.
