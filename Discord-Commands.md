@@ -35,7 +35,7 @@ These commands require sudo permissions to be granted to the user through the [S
 A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tools/acnh/codes/item-list/).  
 * `$lookup <itemName>`: Gets a list of items that contain the request string in English.
 * `$lookuplang <language> <itemName>`: Gets a list of items that contain the request string in a specified language.
-  * Language is provided in a 2 character abbreviation, here's a list of supported languages: 
+  * Language is provided in a 2-3 character string, here's a list of supported languages: 
      * English: `en`
      * Japanese: `jp`
      * German: `de`
