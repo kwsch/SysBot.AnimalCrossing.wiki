@@ -19,7 +19,7 @@ These commands require sudo permissions to be granted to the user through the [S
     * Example: `$dropitem <itemHex> <itemHex> <itemHex>`
 * `$drop <language> <itemName>`: Looks for an item matching the name you provided and drops it.
   * Langauge is optional, default is English. The same languages are supported as with `$lookuplang`.
-  * Up to 7 items can be requested at once, seperated by commas.
+  * Up to 7 items can be requested at once, seperated by commas as some item names include spaces.
 * `$dropdiy <request>`: Drops a DIY recipe with the requested recipe ID(s).
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
   * A maximum of 7 DIYs can be requested per message.
