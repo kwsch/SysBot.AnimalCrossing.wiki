@@ -12,11 +12,14 @@ These commands require sudo permissions to be granted to the user through the [S
   * This command won't work if the configuration `AllowClean` is set to `false`.
   * This command may cause the bot to pick up furniture if they are alone on the island.
 * `$code`: Prints the Dodo Code for the island that was set using `$setcode`.
-* `$dropitem <request>`: Drops a custom item (or items).
+* `$drop <request>`: Drops a custom item (or items).
   * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the item name.
   * Some configurations, like uses on tools, can't be changed within the confines of this bot, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
   * A maximum of 7 items can be requested per message, to request multiple items just put a space between multiple itemhexes.
     * Example: `$dropitem <itemHex> <itemHex> <itemHex>`
+* `$drop <language> <itemName>`: Looks for an item matching the name you provided and drops it.
+  * Langauge is optional, default is English. The same languages are supported as with `$lookuplang`.
+  * Up to 7 items can be requested at once, seperated by commas.
 * `$dropdiy <request>`: Drops a DIY recipe with the requested recipe ID(s).
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
   * A maximum of 7 DIYs can be requested per message.
