@@ -33,7 +33,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 * **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
-* **Offset**: Offset, don't change.
+* **Offset**: Inventory offset, don't change.
 * **WrapAllItems**: Boolean indicating whether or not all items should be wrapped
   * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
 * **WrappingPaper**: Indicates which type of wrapping paper should be used.
