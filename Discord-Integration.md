@@ -22,7 +22,6 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 * **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord. 
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
   * Do no share this token with other people, as it will allow them to run their own code on your bot account.
-  * Make sure to set your bot to private, so that other people can't invite it to their own servers.
 * **Prefix**: Character before your message that indicates it's a command. 
   * Default is `$`.
 * **RoleCustom**: Role name of the role that is required for a user to have before they can use the bot. 
