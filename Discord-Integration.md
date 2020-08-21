@@ -1,3 +1,20 @@
+## Setup 
+Create a new Discord Application and Bot for your server on Discord's [Developer Portal](https://discord.com/developers/applications).
+
+To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions. Click on the OAuth2 tab in the sidebar, select bot under "Scopes," and grant your bot permissions. You will need at minimum:  
+* Send Messages
+* Read Message History
+* Embed Links (for the neat embeds such as in `$info`.)
+* Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
+
+## Before Starting
+When you Start your bots via the GUI, the Discord bot will be launched.  
+
+Configure the bot's settings on your server. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role), and you enter any extra codes needed if you have 2FA enabled.
+
+**NOTE:** You will need to restart the .exe for changes to take affect, after restarting you will also need to set the dodo code again.
+
+## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will be created in the same folder, and look as follows:  
 ![Config.json](https://i.imgur.com/2KgyDuC.png)
 
