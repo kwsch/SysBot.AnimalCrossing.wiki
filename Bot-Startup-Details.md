@@ -18,7 +18,7 @@ A: Either clone the repository and build the solution or follow [this visual gui
 ***
 
 ## General Usage
-For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
+For best use of SysBot.AnimalCrossing, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
 
 * Make sure you are connected to the internet and that your gates are opened before running the bot.
 * Dock your joycons and disable all wireless controllers.
