@@ -24,7 +24,7 @@ We have not heard of anyone being banned for using either of these tools. Howeve
 **I have changed (some setting) but it is not working.**  
 Close the bot and restart it.
 
-**I am getting error messages such as "The server responded with error 403: Forbidden".**
+**I am getting error messages such as "The server responded with error 403: Forbidden".**  
 Your bot is lacking permissions it needs to properly operate. You need to either set its permissions or re-invite your bot with the correct permissions. Review the [Discord Integration](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Integration) page.
 
 **The logs say my bot connected successfully, but the bot is not moving at all ingame.**  
