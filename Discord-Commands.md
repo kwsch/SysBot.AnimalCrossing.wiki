@@ -3,7 +3,7 @@ The following commands are used by the bot. The commands below assume that you h
 
 ### Control Module:
 These commands require sudo permissions to be granted to the user through the [Settings](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Settings).
-* `$detatch`: Detatches the virtual controller so the operator can use their own handheld controller temporarily.
+* `$detach`: Detatches the virtual controller so the operator can use their own handheld controller temporarily.
 * `$setcode <code>`: Sets a string to the Dodo Code property for users to call via the associated command. 
 * `$togglerequests`: Toggles accepting drop requests.
 
