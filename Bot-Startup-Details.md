@@ -13,7 +13,7 @@ _Q: What is the current recommended version of Atmosphère and sys-botbase I nee
 A: SysBot.NET has been extensively tested on Atmosphère 0.12.0 and sys-botbase 1.3.
 
 _Q: How do I install this?_  
-A: Either clone the repository and build the solution or follow [this visual guide](https://imgur.com/a/RW4hvQV) to download the latest prebuilt commit.
+A: Either clone the repository and build the solution or [click here](https://berichan.github.io/GetNHSE/?SysBot) to download the latest prebuilt commit. Alternatively, follow [this visual guide](https://imgur.com/a/RW4hvQV) to download the latest prebuilt commit manually.
 
 ***
 
