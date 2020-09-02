@@ -49,8 +49,8 @@ A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tool
 * `$stack <itemHex> <count>`: Generates a hex with the stack provided stack count applied.
   * Stack count starts at 1, in contrast to [NHSE](https://github.com/kwsch/NHSE). If you put 10 as `count`, you will get 10 of that item instead of 11.
   * This bot doesn't check for you whether or not your stack is legal, what the max stack is for the item provided or if it can even be stacked. If a stack count overflows the maximum for that item it _should_ reset to 1.
-* `$customize <itemHex> <sum>`: Customizes the given item and returns a hex with the provided customization option(s) applied.
-  * If an item has multiple fields to customize, for example beds with differently colored frame and bedding, sum the numbers of each customization option you chose.
+* `$customize <itemHex> <customizationID>`: Customizes the given item and returns a hex with the provided customization option(s) applied.
+  * If an item has multiple fields to customize, for example beds with differently colored frame and bedding, simply sum the numbers of each customization option you chose and use the total as the customizationID.
 
 ### Recipe Module
 * `$recipe <recipeName>`: Gets a list of DIYs that contain the request string in English.
