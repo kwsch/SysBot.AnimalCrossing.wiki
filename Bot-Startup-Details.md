@@ -21,7 +21,7 @@ A: Either clone the repository and build the solution or [click here](https://be
 For best use of SysBot.AnimalCrossing, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
 
 * Make sure you are connected to the internet and that your gates are opened before running the bot.
-* Dock your joycons and disable all wireless controllers.
+* Dock your joycons and disable all extra controllers.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * You will need [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) for the bot to connect to your Switch on port 6000.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
