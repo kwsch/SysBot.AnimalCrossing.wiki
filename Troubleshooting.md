@@ -28,7 +28,7 @@ Close the bot and restart it.
 Your bot is lacking permissions it needs to properly operate. You need to either set its permissions or re-invite your bot with the correct permissions. Review the [Discord Integration](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Integration) page.
 
 **The logs say my bot connected successfully, but the bot is not moving at all ingame.**  
-Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
+Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," re-install sys-botbase and restart your Switch.
 
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
