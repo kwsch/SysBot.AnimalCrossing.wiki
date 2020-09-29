@@ -16,7 +16,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/2KgyDuC.png)
+![Config.json](https://i.imgur.com/yDjNvgN.png)
 
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
 * **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord. 
@@ -34,11 +34,14 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset, don't change.
-* **WrapAllItems**: Boolean indicating whether or not all items should be wrapped
-  * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
-* **WrappingPaper**: Indicates which type of wrapping paper should be used.
-* **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
-  * This may cause furniture close to the player character to be picked up when alone on the island.
+* **DropConfig**: A subsection of the config file for dropping related settings.
+  * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
+    * This may cause furniture close to the player character to be picked up when alone on the island.
+  * **NoActivitySeconds**: The time in seconds before the bot autocleans if enabled.
+  * **PickupCount**: The amount of items to pick up when cleaning.
+  * **WrapAllItems**: Boolean indicating whether or not all items should be wrapped
+    * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
+  * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **AllowClean**: Boolean indicating whether or not `$clean` can be used to pick up items surrounding the player character.
 * **IP**: The IP that should be connected to. Y
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
