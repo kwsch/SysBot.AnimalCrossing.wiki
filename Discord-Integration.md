@@ -15,9 +15,10 @@ Configure the bot's settings on your server. If you only want it in a few specif
 **NOTE:** You will need to restart the .exe for changes to take affect, after restarting you will also need to set the dodo code again.
 
 ## Config
-When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/yDjNvgN.png)
+When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
+![Config.json](https://i.imgur.com/wzta3cu.png)
 
+### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
 * **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord. 
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
@@ -45,4 +46,8 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, `config.json` will b
 * **AllowClean**: Boolean indicating whether or not `$clean` can be used to pick up items surrounding the player character.
 * **IP**: The IP that should be connected to. Y
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
-* **Port**: Port the bot will try to connect to, do not change this.
+* **Port**: Port the bot will try to connect to, do not change this.  
+
+### Final result
+For comparison, here's what my `config.json` looks like after filling out all the fields:    
+![Config.json](https://i.imgur.com/yDjNvgN.png)
