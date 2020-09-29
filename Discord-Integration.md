@@ -48,6 +48,6 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
 
-### Final result
+### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
 ![Config.json](https://i.imgur.com/yDjNvgN.png)
