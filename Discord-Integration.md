@@ -16,7 +16,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/wzta3cu.png)
+![Config.json](https://i.imgur.com/i2laSbZ.png)
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -34,7 +34,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 * **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
-* **Offset**: Inventory offset, don't change.
+* **Offset**: Inventory offset, don't change this. It should be `2881640512`.
 * **DropConfig**: A subsection of the config file for dropping related settings.
   * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
     * This may cause furniture close to the player character to be picked up when alone on the island.
@@ -50,4 +50,4 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json](https://i.imgur.com/yDjNvgN.png)
+![Config.json](https://i.imgur.com/Y5nevMN.png)
