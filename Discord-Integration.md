@@ -16,7 +16,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/i2laSbZ.png)
+![Config.json](https://i.imgur.com/e2gvFFV.png)
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -51,4 +51,4 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json](https://i.imgur.com/Y5nevMN.png)
+![Config.json](https://i.imgur.com/ruqHdu9.png)
