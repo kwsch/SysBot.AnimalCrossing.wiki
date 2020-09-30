@@ -35,6 +35,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset, don't change this. It should be `2881640512`.
+* **RequireValidInventoryMetadata**: Wether or not the inventory offset needs to be valid. Leave this on `true` unless you _really_ know what you're doing.
 * **DropConfig**: A subsection of the config file for dropping related settings.
   * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
     * This may cause furniture close to the player character to be picked up when alone on the island.
