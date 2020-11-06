@@ -16,7 +16,14 @@ Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/relea
 
 **I am unable to connect.**  
 **I instantly get a crash every time I try to connect or start a bot.**  
-There is a problem with your connection details. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your IP is correct (check Homebrew Menu and press Y), that your port is 6000 (DO NOT CHANGE THIS), that your PC is on the same network as your Switch, and that you are online in-game.
+I get an error about ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
+There is a problem with your connection setup, or your connection has ended and crashed the bot. Ensure that:
+1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
+2. Your IP is correct (check Homebrew Menu and press Y).
+3. Your port is 6000 (DO NOT CHANGE THIS).
+4. Your PC is on the same network as your Switch.
+5. You are either online in-game or running ldn_mitm.
+6. Your Switch is close enough to your router to reduce Wi-Fi errors.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
