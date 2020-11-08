@@ -16,7 +16,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/e2gvFFV.png)
+![Config.json](https://i.imgur.com/ja3zx7z.png)
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -25,8 +25,8 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * Do not share this token with other people, as it will allow them to run their own code on your bot account.
 * **Prefix**: Character before your message that indicates it's a command. 
   * Default is `$`.
-* **RoleCustom**: Role name of the role that is required for a user to have before they can use the bot. 
-  * Leaving this empty will make it so no role is required.
+* **RoleUseBot**: Name of the role required to use bot commands other than `$help` and `$info`.  
+  * Leaving this as the default `@everyone` will make it so no role is required.
 * **Channels**: List of channel IDs in which commands may be used. 
   * Leaving this empty causes commands to be usable in any channel.
 * **Users**: List of user IDs that are allowed to use commands. 
@@ -53,4 +53,4 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json](https://i.imgur.com/ruqHdu9.png)
+![Config.json](https://i.imgur.com/NvsmoGY.png)
