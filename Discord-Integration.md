@@ -16,7 +16,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
-![Config.json](https://i.imgur.com/ja3zx7z.png)
+![Config.json Template](https://i.imgur.com/pPWX8dO.png)
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -35,7 +35,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset. Don't change this unless you're manually updating it for a new game update.
-  * Since v1.5, the offset should be `2881640512`. This offset still works with the current version (v1.5.1).
+  * For the current version (v1.6.0) the offset should be `2906423256`.  
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
   * Leave this on `true` unless you _really_ know what you're doing.
 * **DropConfig**: A subsection of the config file for dropping related settings.
@@ -53,4 +53,4 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json](https://i.imgur.com/NvsmoGY.png)
+![Config.json Example](https://i.imgur.com/nzYspeC.png)
