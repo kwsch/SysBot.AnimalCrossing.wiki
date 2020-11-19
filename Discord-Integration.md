@@ -15,7 +15,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 **NOTE:** You will need to restart the .exe for changes to take affect, after restarting you will also need to set the dodo code again.
 
 ## Config
-When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder, and look as follows:  
+When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder. It will look as follows:  
 ![Config.json Template](https://i.imgur.com/pPWX8dO.png)
 
 ### Config fields
