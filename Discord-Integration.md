@@ -8,11 +8,11 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 * Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 
 ## Before Starting
-When you Start your bots via the GUI, the Discord bot will be launched.  
+When you start the application by clicking the `.exe`, the Discord bot will be launched.  
 
 Configure the bot's settings on your server. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role), and you enter any extra codes needed if you have 2FA enabled.
 
-**NOTE:** You will need to restart the .exe for changes to take affect, after restarting you will also need to set the dodo code again.
+**NOTE:** You will need to restart the `.exe` for changes to take affect, after restarting you will also need to set the dodo code again.
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder. It will look as follows:  
