@@ -5,7 +5,9 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 * Send Messages
 * Read Message History
 * Embed Links (for the neat embeds such as in `$info`.)
-* Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
+
+Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
+- Enable ``Privileged Gateway Intents`` and ``Server Members Intent`` under the same tab.
 
 ## Before Starting
 When you start the application by clicking the `.exe`, the Discord bot will be launched.  
