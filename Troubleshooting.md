@@ -34,8 +34,14 @@ Close the bot and restart it.
 **I am getting error messages such as "The server responded with error 403: Forbidden".**  
 Your bot is lacking permissions it needs to properly operate. You need to either set its permissions or re-invite your bot with the correct permissions. Review the [Discord Integration](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Integration) page.
 
-**The logs say my bot connected successfully, but the bot is not moving at all ingame.**  
+
+
+**The logs say my bot connected successfully, but the character is not moving at all.**  
 Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," re-install sys-botbase and restart your Switch.
+
+**I am getting an error like ``Inventory read from 2906423256 (0xAD3C7FD8) does not appear to be valid.``**  
+To get the inventory offset of the current player for an island which has multiple players, use this formula (on 1.6.0):  
+``2906423256 + (1260408 * (number of players on your island - 1))``
 
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
