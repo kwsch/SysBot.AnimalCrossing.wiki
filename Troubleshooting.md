@@ -11,8 +11,8 @@ Please ensure that you have the game and opened it.
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! 
 * To update to the latest commit, either clone the repo and build the solution or use [this visual guide](https://imgur.com/a/RW4hvQV) to download the latest commit prebuilt.
 
-**I am using sys-botbase version 1.4 or 1.5.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 and 1.5 are known to cause many issues.
+**I am using sys-botbase version 1.3, 1.4, or 1.5, and I am having connection errors.**  
+The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions cause various issues. Remember to restart your Switch after installing a sysmodule.
 
 **I am unable to connect.**  
 **I instantly get a crash every time I try to connect or start a bot.**  
