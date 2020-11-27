@@ -41,8 +41,8 @@ Dock your joycons and disconnect any extra controllers. It is also acceptable to
 
 **I am getting an error like ``Inventory read from 2906423256 (0xAD3C7FD8) does not appear to be valid.``**  
 **The bot says it's injecting on 1.6.0 and nothing appears in my inventory.**  
-To get the inventory offset of the current player for an island which has multiple players, use this formula (on 1.6.0):  
-``2906423256 + (1260408 * (number of players on your island - 1))``
+To get the inventory offset of the current player for an island which has multiple player profiles, use this formula (on 1.6.0):  
+``2906423256 + (1260408 * (number of profiles on your island - 1))``
 
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
