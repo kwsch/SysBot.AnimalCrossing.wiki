@@ -40,6 +40,7 @@ Your bot is lacking permissions it needs to properly operate. You need to either
 Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase and restart your Switch.
 
 **I am getting an error like ``Inventory read from 2906423256 (0xAD3C7FD8) does not appear to be valid.``**  
+**The bot says it's injecting on 1.6.0 and nothing appears in my inventory.**  
 To get the inventory offset of the current player for an island which has multiple players, use this formula (on 1.6.0):  
 ``2906423256 + (1260408 * (number of players on your island - 1))``
 
