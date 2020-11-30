@@ -37,7 +37,8 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset. Don't change this unless you're manually updating it for a new game update.
-  * For the current version (v1.6.0) the offset should be `2906423256`.  
+  * For the current version (v1.6.0) the offset should be `2906423256` if you have one player profile on your island.  
+  * If you have more than one player profile, use this formula to determine the offset: ``2906423256 + (1260408 * (number of profiles on your island - 1))``
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
   * Leave this on `true` unless you _really_ know what you're doing.
 * **DropConfig**: A subsection of the config file for dropping related settings.
