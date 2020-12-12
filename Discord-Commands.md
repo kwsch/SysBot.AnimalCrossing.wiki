@@ -15,14 +15,15 @@ These commands require sudo permissions to be granted to the user through the [S
 * `$drop <request>`: Drops a custom item (or items).
   * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the item name.
   * Some configurations, like uses on tools, can't be changed within the confines of this bot, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
-  * A maximum of 7 items can be requested per message, to request multiple items just put a space between multiple itemhexes.
+  * The number of items that can be dropped using a single command is limited. The default is 7 but this can be changed in your `config.json`.
+    * To request multiple items just put a space between multiple itemhexes.
     * Example: `$dropitem <itemHex> <itemHex> <itemHex>`
 * `$drop <language> <itemName>`: Looks for an item matching the name you provided and drops it.
   * Language is optional, default is English. The same languages are supported as with `$lookuplang`.
-  * Up to 7 items can be requested at once, seperated by commas as some item names include spaces.
+  * Item count limitations are the same as `$drop`.
 * `$dropdiy <request>`: Drops a DIY recipe with the requested recipe ID(s).
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
-  * A maximum of 7 DIYs can be requested per message.
+  * Item count limitations are the same as `$drop`.
 
 ### Help Module:
 * `$help`: Lists available commands.
