@@ -18,7 +18,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder. It will look as follows:  
-![Config.json Template](https://i.imgur.com/pPWX8dO.png)
+![Config.json Template](https://i.imgur.com/Ut8XeyH.png)
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -45,6 +45,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
   * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
     * This may cause furniture close to the player character to be picked up when alone on the island.
   * **NoActivitySeconds**: The time in seconds before the bot autocleans if enabled.
+  * **MaxDropCount**: The max amount of items users can drop in a single command.
   * **PickupCount**: The amount of items to pick up when cleaning.
   * **WrapAllItems**: Boolean indicating whether or not all items should be wrapped
     * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
@@ -56,4 +57,4 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config Example
 For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json Example](https://i.imgur.com/nzYspeC.png)
+![Config.json Example](https://i.imgur.com/0l5GP81.png)
