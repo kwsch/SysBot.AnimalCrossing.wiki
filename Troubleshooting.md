@@ -44,6 +44,13 @@ Dock your joycons and disconnect any extra controllers. It is also acceptable to
 To get the inventory offset of the current player for an island which has multiple player profiles, use this formula (on 1.6.0):  
 ``2906423256 + (1260408 * (number of profiles on your island - 1))``
 
+**I cannot count the number of profiles on my island.**  
+**I do not understand what a "profile" is.**  
+A player profile for calculating offsets is a playable character that lives on your island. Look at the villagers on your island and count up the ones that are not NPCs. Do not count:
+- Any character visiting your island via Dodo flights.
+- Any profile on your Switch that has never created an AC villager.
+- NPCs. If it's controlled by the game, this is obviously not a player profile.
+
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
 
