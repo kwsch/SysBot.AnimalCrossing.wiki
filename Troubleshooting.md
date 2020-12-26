@@ -46,7 +46,7 @@ To get the inventory offset of the current player for an island which has multip
 
 **I cannot count the number of profiles on my island.**  
 **I do not understand what a "profile" is.**  
-A player profile for calculating offsets is a playable character that lives on your island. Look at the villagers on your island and count up the ones that are not NPCs. Do not count:
+A player profile for calculating offsets is a playable character that lives on your island. Look at the villagers on your island and count up the ones that are played by real humans. Do not count:
 - Any character visiting your island via Dodo flights.
 - Any profile on your Switch that has never created an AC villager.
 - NPCs. If it's controlled by the game, this is obviously not a player profile.
