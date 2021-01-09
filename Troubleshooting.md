@@ -44,6 +44,9 @@ Dock your joycons and disconnect any extra controllers. It is also acceptable to
 To get the inventory offset of the current player for an island which has multiple player profiles, use this formula (on 1.6.0):  
 ``2906423256 + (1260408 * (number of profiles on your island - 1))``
 
+**Some of the items I'm trying to drop turn into tree branches.**
+In the 2020 Halloween update, ACNH has been patched to prevent undroppable items such as animals being dropped. Previously, Sysbot could drop them anyways by spawning them in a wrapped state. Ever since the aforementioned update, these items turn into tree branches when wrapped.
+
 **I cannot count the number of profiles on my island.**  
 **I do not understand what a "profile" is.**  
 A player profile for calculating offsets is a playable character that lives on your island. Look at the villagers on your island and count up the ones that are played by real humans. Do not count:
