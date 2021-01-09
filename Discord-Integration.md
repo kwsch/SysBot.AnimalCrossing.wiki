@@ -22,7 +22,8 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
 
 ### Config fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
-* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord. 
+* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord.
+  * This will also display in the playing status of your bot. It will say `Playing` followed by whatever you changed this variable to.
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
   * Do not share this token with other people, as it will allow them to run their own code on your bot account.
 * **Prefix**: Character before your message that indicates it's a command. 
