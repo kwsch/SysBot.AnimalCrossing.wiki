@@ -17,25 +17,12 @@ Configure the bot's settings on your server. If you only want it in a few specif
 **NOTE:** You will need to restart the `.exe` for changes to take affect, after restarting you will also need to set the dodo code again.
 
 ## Config
-When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.json` will be created in the same folder. It will look as follows:  
-![Config.json Template](https://i.imgur.com/Ut8XeyH.png)
+When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
+![Template config.json](https://i.imgur.com/X4Cj1P7.png)
+![Template discord.json](https://i.imgur.com/taShbBX.png)
 
-### Config fields
+### config.json fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
-* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord.
-  * This will also display in the playing status of your bot. It will say `Playing` followed by whatever you changed this variable to.
-* **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
-  * Do not share this token with other people, as it will allow them to run their own code on your bot account.
-* **Prefix**: Character before your message that indicates it's a command. 
-  * Default is `$`.
-* **RoleUseBot**: Name of the role required to use bot commands other than `$help` and `$info`.  
-  * Leaving this as the default `@everyone` will make it so no role is required.
-* **Channels**: List of channel IDs in which commands may be used. 
-  * Leaving this empty causes commands to be usable in any channel.
-* **Users**: List of user IDs that are allowed to use commands. 
-  * Leaving this empty causes anyone to be able to use commands.
-* **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
-  * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset. Don't change this unless you're manually updating it for a new game update.
   * For the current version (v1.6.0) the offset should be `2906423256` if you have one player profile on your island.  
@@ -52,10 +39,31 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template`config.js
     * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
   * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **AllowClean**: Boolean indicating whether or not `$clean` can be used to pick up items surrounding the player character.
+* **AllowValidate**: Boolean indicating whether or not `$validate` can be used to validate the inventory offset.
+* **RestartOnCrash**: Boolean indicating whether or not the bot should try to restart and reconnect on a crash.
+* **MaximumRestarts**: The maximum amount of times the bot should try to restart after a crash before giving up.
+* **UptimeTreshold**: Amount of time the bot must be connected before considered stable.
 * **IP**: The IP that should be connected to. Y
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
 
-### Config Example
-For comparison, here's what my `config.json` looks like after filling out all the fields:    
-![Config.json Example](https://i.imgur.com/0l5GP81.png)
+### discord.json fields
+* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord.
+  * This will also display in the playing status of your bot. It will say `Playing` followed by whatever you changed this variable to.
+* **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
+  * Do not share this token with other people, as it will allow them to run their own code on your bot account.
+* **Prefix**: Character before your message that indicates it's a command. 
+  * Default is `$`.
+* **RoleUseBot**: Name of the role required to use bot commands other than `$help` and `$info`.  
+  * Leaving this as the default `@everyone` will make it so no role is required.
+* **Channels**: List of channel IDs in which commands may be used. 
+  * Leaving this empty causes commands to be usable in any channel.
+* **Users**: List of user IDs that are allowed to use commands. 
+  * Leaving this empty causes anyone to be able to use commands.
+* **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
+  * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
+
+### Examples
+For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
+![Example config.json](https://i.imgur.com/mQddstx.png)
+![Example discord.json](https://i.imgur.com/OaR4ciS.png)
