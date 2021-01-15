@@ -18,7 +18,9 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
-![Template config.json](https://i.imgur.com/X4Cj1P7.png)
+Config.json:  
+![Template config.json](https://i.imgur.com/X4Cj1P7.png)  
+Discord.json:  
 ![Template discord.json](https://i.imgur.com/taShbBX.png)
 
 ### config.json fields
@@ -65,5 +67,7 @@ When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.j
 
 ### Examples
 For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
-![Example config.json](https://i.imgur.com/mQddstx.png)
+Config.json:  
+![Example config.json](https://i.imgur.com/mQddstx.png)  
+Discord.json:  
 ![Example discord.json](https://i.imgur.com/OaR4ciS.png)
