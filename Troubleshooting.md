@@ -56,7 +56,7 @@ A player profile for calculating offsets is a playable character that lives on y
 In the 2020 Halloween update, ACNH has been patched to prevent undroppable items such as animals being dropped. Previously, Sysbot could drop them anyways by spawning them in a wrapped state. Ever since the aforementioned update, these items turn into tree branches when wrapped.
 
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
-Use a reliable connection. Windows 7 is known to have issues.
+Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and not supported.
 
 ## I have read all of this, but nothing is working.  
 Make sure you have read the wiki thoroughly. Also make sure you have rebooted your Switch.  
