@@ -19,7 +19,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
 Config.json:  
-![Template config.json](https://i.imgur.com/X4Cj1P7.png)  
+![Template config.json](https://i.imgur.com/ALbRgB7.png)  
 Discord.json:  
 ![Template discord.json](https://i.imgur.com/taShbBX.png)
 
@@ -45,6 +45,9 @@ Discord.json:
 * **RestartOnCrash**: Boolean indicating whether or not the bot should try to restart and reconnect on a crash.
 * **MaximumRestarts**: The maximum amount of times the bot should try to restart after a crash before giving up.
 * **UptimeTreshold**: Amount of time the bot must be connected before considered stable.
+* **Protocol**: Determines which protocol the bot will use to connect to your switch.
+  * `0`: Wireless trough [sys-botbase](https://github.com/olliz0r/sys-botbase) using the `IP` you provide below.
+  * `1`: USB through [USB-botbase](https://github.com/fishguy6564/USB-Botbase).
 * **IP**: The IP that should be connected to. Y
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
@@ -68,6 +71,6 @@ Discord.json:
 ### Examples
 For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
 Config.json:  
-![Example config.json](https://i.imgur.com/mQddstx.png)  
+![Example config.json](https://i.imgur.com/1HuTu1T.png)  
 Discord.json:  
 ![Example discord.json](https://i.imgur.com/OaR4ciS.png)
