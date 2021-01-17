@@ -48,7 +48,7 @@ Discord.json:
 * **Protocol**: Determines which protocol the bot will use to connect to your switch.
   * `0`: Wireless trough [sys-botbase](https://github.com/olliz0r/sys-botbase) using the `IP` you provide below.
   * `1`: USB through [USB-botbase](https://github.com/fishguy6564/USB-Botbase).
-* **IP**: The IP that should be connected to. Y
+* **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
 
