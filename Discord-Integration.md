@@ -46,7 +46,7 @@ Discord.json:
 * **MaximumRestarts**: The maximum amount of times the bot should try to restart after a crash before giving up.
 * **UptimeTreshold**: Amount of time the bot must be connected before considered stable.
 * **Protocol**: Determines which protocol the bot will use to connect to your switch.
-  * `0`: Wireless trough [sys-botbase](https://github.com/olliz0r/sys-botbase) using the `IP` you provide below.
+  * `0`: Wireless through [sys-botbase](https://github.com/olliz0r/sys-botbase) using the `IP` you provide below.
   * `1`: USB through [USB-botbase](https://github.com/fishguy6564/USB-Botbase).
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
