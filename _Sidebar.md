@@ -1,5 +1,6 @@
 [Home](https://github.com/kwsch/SysBot.AnimalCrossing/wiki)  
 1. [Bot Startup Details](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Bot-Startup-Details)
+    - [USB-Botbase Setup](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/USB-Botbase-Setup)
 2. [Discord Integration](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Integration)
 3. [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands)
 4. [Troubleshooting](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Troubleshooting)
