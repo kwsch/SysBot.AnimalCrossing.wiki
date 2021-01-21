@@ -19,9 +19,9 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
 Config.json:  
-![Template config.json](https://i.imgur.com/ALbRgB7.png)  
+![Template config.json](https://i.imgur.com/YhhCObG.png)  
 Discord.json:  
-![Template discord.json](https://i.imgur.com/taShbBX.png)
+![Template discord.json](https://i.imgur.com/RHmWMuj.png)
 
 ### config.json fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
@@ -40,6 +40,26 @@ Discord.json:
   * **WrapAllItems**: Boolean indicating whether or not all items should be wrapped
     * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
   * **WrappingPaper**: Indicates which type of wrapping paper should be used.
+* **FieldItemConfig**: A subsection of the config related to spawning items.
+  * **FieldItemOffset**: Offset to load field items from. For the current version (v1.6.0) this should be `2881463948`.
+  * **FieldItemLayerPath**: Path to a dumped `.nhl` file from [NHSE](https://github.com/kwsch/NHSE).
+  * **FullRefreshCooldownMinutes**: How often the bot should refresh the field.
+  * **InjectFieldItemLayer**: Whether the bot should inject the `.nhl` file provided over your current layer.
+  * **InjectFieldItemRequest**: Placeholder.
+  * **MaxSpawnCount**: How many items can be spawned per message.
+  * **SpawnMaxHeight**: The max vertical height of a drop.
+  * **SpawnSpacingX**: Amount of tiles between drops on the X axis.
+  * **SpawnSpacingY**: Amount of tiles between drops on the Y axis.
+    * Must be equal to or higher than `SpawnMaxHeight`.
+  * **SpawnMinX**: The minimum amount of tiles there need to be between your spawn and the left border.
+    * For easy reading of tiles, use [NHSE](https://github.com/kwsch/NHSE) to easily navigate your map and see coordinates.
+  * **SpawnMinY**: The minimum amount of tiles there need to be between your spawn and the top border.
+  * **SpawnMaxX**: The minimum amount of tiles there need to be between your spawn and the right border.
+  * **SpawnMaxY**: The minimum amount of tiles there need to be between your spawn and the bottom border.
+  * **Mode**: The shape your spawn should try to make.
+    * `0`: Fills vertical untill it hits `SpawnMaxHeight` length, then creates a second vertical line to the right.
+    * `1`: Tries to create a square.
+    * `2`: Vertical columns only.
 * **AllowClean**: Boolean indicating whether or not `$clean` can be used to pick up items surrounding the player character.
 * **AllowValidate**: Boolean indicating whether or not `$validate` can be used to validate the inventory offset.
 * **RestartOnCrash**: Boolean indicating whether or not the bot should try to restart and reconnect on a crash.
@@ -67,10 +87,11 @@ Discord.json:
   * Leaving this empty causes anyone to be able to use commands.
 * **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
   * A list of commands can be found on the [Discord Commands](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands) page.
+* **ModuleBlacklist**: List of modules you want to disable.
 
 ### Examples
 For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
 Config.json:  
-![Example config.json](https://i.imgur.com/1HuTu1T.png)  
+![Example config.json](https://i.imgur.com/ELgfMbn.png)  
 Discord.json:  
-![Example discord.json](https://i.imgur.com/OaR4ciS.png)
+![Example discord.json](https://i.imgur.com/OWVdqk2.png)
