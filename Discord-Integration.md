@@ -45,7 +45,7 @@ Discord.json:
   * **FieldItemLayerPath**: Path to a dumped `.nhl` file from [NHSE](https://github.com/kwsch/NHSE).
   * **FullRefreshCooldownMinutes**: How often the bot should refresh the field.
   * **InjectFieldItemLayer**: Whether the bot should inject the `.nhl` file provided over your current layer.
-  * **InjectFieldItemRequest**: Placeholder.
+  * **InjectFieldItemRequest**: 
   * **MaxSpawnCount**: How many items can be spawned per message.
   * **SpawnMaxHeight**: The max vertical height of a drop.
   * **SpawnSpacingX**: Amount of tiles between drops on the X axis.
