@@ -6,13 +6,16 @@ These commands require sudo permissions to be granted to the user through the [S
 * `$detach`: Detatches the virtual controller so the operator can use their own handheld controller temporarily.
 * `$setcode <code>`: Sets a string to the Dodo Code property for users to call via the associated command. 
 * `$togglerequests`: Toggles accepting drop requests.
+* `$togglespawns`: Toggles accepting item spawns.
+* `$togglelayer`: Toggles refreshing the layer automatically.
+* `$reloadlayer`: Refreshes the layer on command.
+* `$validate`: Validates offsets.
 
 ### Drop Module:
 * `$clean`: Picks up items around the bot.
   * This command won't work if the configuration `AllowClean` is set to `false`.
   * This command may cause the bot to pick up furniture if they are alone on the island.
-* `$code`: Prints the Dodo Code for the island that was set using `$setcode`.
-* `$drop <request>`: Drops a custom item (or items).
+* `$dropitem <request>`: Drops a custom item (or items).
   * Request should be provided as the hexid of the item you want. You can use `$lookup` to find this using the item name.
   * Some configurations, like uses on tools, can't be changed within the confines of this bot, for this you will have to create an item in [NHSE](https://github.com/kwsch/NHSE)'s Inventory Editor and double click its icon to copy the itemhex for use with this bot. You can press `Ctrl+I` on [NHSE](https://github.com/kwsch/NHSE)'s startup screen if you don't have a save to load to still load the Inventory Editor.
   * The number of items that can be dropped using a single command is limited. The default is 7 but this can be changed in your `config.json`.
@@ -25,12 +28,26 @@ These commands require sudo permissions to be granted to the user through the [S
   * Request should be provided as the diyid of the item you want. You can find these [here](https://mpql.net/tools/acnh/codes/item-list/).
   * Item count limitations are the same as `$drop`.
 
+### FieldItem Module:
+* `$spawnnhi`: Spawns item using the attached `.nhi` files. These can be dumped from the [NHSE](https://github.com/kwsch/NHSE) item editor.
+* `$spawnitems`: Spawns items using regular hex codes, similar to `$drop`.
+
 ### Help Module:
 * `$help`: Lists available commands.
 * `$help <command>`: Lists information about a specific command.
 
 ### Info Module: 
 * `$info`: Displays general information about the bot.
+
+### Island Module:
+* `$code`: Prints the Dodo Code for the island that was set using `$setcode`.
+* `$visitorcount`: Shows how many people are currently on the island.
+  * Only shows people who used `$join`.
+* `$visitorlist`: Returns a list of all visitors.
+* `$join`: Registers you as having joined the island.
+  * This can be made mandatory before using other commands in the `config.json`.
+* `$leave`: Registers you as having left the island.
+* `$time`: Displays the amount of time you have been on the island.
 
 ### Item Module:
 A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tools/acnh/codes/item-list/).  
@@ -54,7 +71,7 @@ A list of items with hexes and DIY IDs can be found [here](https://mpql.net/tool
   * If an item has multiple fields to customize, for example beds with differently colored frame and bedding, simply sum the numbers of each customization option you chose and use the total as the customizationID.
   * A list of customization options can be seen through `$item`.
 
-### Recipe Module
+### Recipe Module:
 * `$recipe <recipeName>`: Gets a list of DIYs that contain the request string in English.
   * Almost identical in function to `$lookup`, but for DIYs.
 * `$recipelang <recipeName>`: Gets a list of DIYs that contain the request string in a specified language.
