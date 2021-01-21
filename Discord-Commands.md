@@ -29,7 +29,8 @@ These commands require sudo permissions to be granted to the user through the [S
   * Item count limitations are the same as `$drop`.
 
 ### FieldItem Module:
-* `$spawnnhi`: Spawns item using the attached `.nhi` files. These can be dumped from the [NHSE](https://github.com/kwsch/NHSE) item editor.
+* `$spawnnhi`: Spawns item using the attached `.nhi` files. 
+  * These can be dumped from the [NHSE](https://github.com/kwsch/NHSE) item editor.
 * `$spawnitems`: Spawns items using regular hex codes, similar to `$drop`.
 
 ### Help Module:
