@@ -44,7 +44,7 @@ Discord.json:
     * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
   * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **FieldItemConfig**: A subsection of the config related to spawning items.
-  * **FieldItemOffset**: Offset to load field items from. For the current version (v1.6.0) this should be `2881463948`.
+  * **FieldItemOffset**: Offset to load field items from. For the current version (v1.7.0) this should be `2881505480`.
   * **FieldItemLayerPath**: Path to a dumped `.nhl` file from [NHSE](https://github.com/kwsch/NHSE).
   * **FullRefreshCooldownMinutes**: How often the bot should refresh the field.
   * **InjectFieldItemLayer**: Whether the bot should inject the `.nhl` file provided over your current layer.
