@@ -31,6 +31,9 @@ Discord.json:
   * If you have more than one player profile, use this formula to determine the offset: ``2906423256 + (1260408 * (number of profiles on your island - 1))``
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
   * Leave this on `true` unless you _really_ know what you're doing.
+* **RequireJoin**: Whether or not members are forced to use `$join` before using other commands.
+* **MaxVisitorCount**: The max amount of visitors that can be on your island at once. 
+  * Only counts people who used `$join`.
 * **DropConfig**: A subsection of the config file for dropping related settings.
   * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
     * This may cause furniture close to the player character to be picked up when alone on the island.
