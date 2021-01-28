@@ -27,8 +27,8 @@ Discord.json:
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset. Don't change this unless you're manually updating it for a new game update.
-  * For the current version (v1.6.0) the offset should be `2906423256` if you have one player profile on your island.  
-  * If you have more than one player profile, use this formula to determine the offset: ``2906423256 + (1260408 * (number of profiles on your island - 1))``
+  * For the current version (v1.7.0) the offset should be `2900022576` if you have one player profile on your island.  
+  * If you have more than one player profile, use this formula to determine the offset: ``2900022576 + (1106856 * (number of profiles on your island - 1))``
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
   * Leave this on `true` unless you _really_ know what you're doing.
 * **RequireJoin**: Whether or not members are forced to use `$join` before using other commands.
