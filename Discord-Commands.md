@@ -4,7 +4,7 @@ The following commands are used by the bot. The commands below assume that you h
 ### Remote Control Module:
 * `$click <button>`: Clicks the specified button.
 * `$setstick <s> <x> <y> <ms>`: Sets the stick to the specified position for a set amount of time in milliseconds.
-  * Example: `$setstick R 10 10 45`.
+  * Example: `$setstick left 10 10 45`.
 * `$readmemory <offset> <length>`: Read memory from specified offset.
 * `$writememory <offset> <hex>`: Writes memory to specified offset.
 * `$getoffset <pointer>`: Gets offset from a specified pointer.
