@@ -19,16 +19,19 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
 Config.json:  
-![Template config.json](https://i.imgur.com/AenYvl8.png)  
+![Template config.json](https://i.imgur.com/72VXnbG.png)  
 Discord.json:  
 ![Template discord.json](https://i.imgur.com/RHmWMuj.png)
 
 ### config.json fields
 * **AcceptingCommands**: Boolean indicating whether or not your bot will accept commands, you will most likely want to leave this on `true`.
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
-* **Offset**: Inventory offset. Don't change this unless you're manually updating it for a new game update.
-  * For the current version (v1.7.0) the offset should be `2900022576` if you have one player profile on your island.  
-  * If you have more than one player profile, use this formula to determine the offset: ``2900022576 + (1106856 * (number of profiles on your island - 1))``
+* **Offset**: Inventory offset. Leave this at 0 if you wish to have your offset determined dynamically.
+  * If you want to manually add your offset:
+    * For the current version (v1.7.0) the offset should be `2900022576` if you have one player profile on your island.  
+    * If you have more than one player profile, use this formula to determine the offset: ``2900022576 + (1106856 * (number of profiles on your island - 1))``
+* **ProfileCount**: Amount of human profiles that are on your island.
+  * Used to dynamically determine the right inventory offset; only used if `Offset` is left at 0.
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
   * Leave this on `true` unless you _really_ know what you're doing.
 * **RequireJoin**: Whether or not members are forced to use `$join` before using other commands.
@@ -44,7 +47,6 @@ Discord.json:
     * Default is `yes` since this makes `drop item` the first option when selecting an item in-game, making the task more generic and faster.
   * **WrappingPaper**: Indicates which type of wrapping paper should be used.
 * **FieldItemConfig**: A subsection of the config related to spawning items.
-  * **FieldItemOffset**: Offset to load field items from. For the current version (v1.7.0) this should be `2881505480`.
   * **FieldItemLayerPath**: Path to a dumped `.nhl` file from [NHSE](https://github.com/kwsch/NHSE).
   * **FullRefreshCooldownMinutes**: How often the bot should refresh the field.
   * **InjectFieldItemLayer**: Whether the bot should inject the `.nhl` file provided over your current layer.
@@ -63,11 +65,30 @@ Discord.json:
     * `0`: Fills vertical untill it hits `SpawnMaxHeight` length, then creates a second vertical line to the right.
     * `1`: Tries to create a square.
     * `2`: Vertical columns only.
+* **ViewConfig**: Teleportation and dynamic session management.
+  * **AllowTeleportation**: Toggles teleportation-related commands.
+  * **DodoCodeRetrieval**: Allows the bot to open a session or check the dodo code itself on bot start-up if enabled.
+    * Can still be used if `AllowTeleportation` is disabled.
+  * **SkipSessionCheck**: Whether or not to check if a session actually exists.
+    * If this is set to `true` while `DodoCodeRetrieval` is set to `true`, the bot will return nothing as the dodo code if a session doesn't already exist. If this is set to `false`, the bot will attempt to open your gates and start a session.
+  * **OverworldLoopCheckDelay**: Bot will check if a session still exists and if bot is still in the right position every x milliseconds.
+  * **AirportX**: X co-ordinate of your airport.
+  * **AirportY**: Y co-ordinate of your airport.
+  * **DropX**: X co-ordinate of the spot where you want your bot to drop items.
+  * **DropY**: Y co-ordinate of the spot where you want your bot to drop items.
+* **VillagerConfig**: Villager injection.
+  * **AllowVillagerInjection**: Whether or not users are allowed to inject villagers.
+    * This will overwrite your existing villagers if enabled.
+  * **MinVillagerIndex**: The lowest index villager to overwrite.
+  * **MaxVillagerIndex**: The highest index villager to overwrite.
+  * **StaleSeconds**: The minimum time between villager injections in seconds.
+
 * **AllowClean**: Boolean indicating whether or not `$clean` can be used to pick up items surrounding the player character.
 * **AllowValidate**: Boolean indicating whether or not `$validate` can be used to validate the inventory offset.
 * **RestartOnCrash**: Boolean indicating whether or not the bot should try to restart and reconnect on a crash.
 * **MaximumRestarts**: The maximum amount of times the bot should try to restart after a crash before giving up.
 * **UptimeTreshold**: Amount of time the bot must be connected before considered stable.
+* **MaximumTransferSize**: Allows you to set a cap on the amount of data being transferred to your Switch at once.
 * **Protocol**: Determines which protocol the bot will use to connect to your switch.
   * `0`: Wireless through [sys-botbase](https://github.com/olliz0r/sys-botbase) using the `IP` you provide below.
   * `1`: USB through [USB-botbase](https://github.com/fishguy6564/USB-Botbase).
@@ -95,6 +116,6 @@ Discord.json:
 ### Examples
 For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
 Config.json:  
-![Example config.json](https://i.imgur.com/zgibKrX.png)  
+![Example config.json](https://i.imgur.com/7YqQbxU.png)  
 Discord.json:  
 ![Example discord.json](https://i.imgur.com/OWVdqk2.png)
