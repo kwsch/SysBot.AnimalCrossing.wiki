@@ -55,7 +55,8 @@ These commands require sudo permissions to be granted to the user through the [S
 * `$visitorlist`: Returns a list of all visitors.
 * `$join`: Registers you as having joined the island.
   * This can be made mandatory before using other commands in the `config.json`.
-* `$leave`: Registers you as having left the island.
+* `$leave (<userID>)`: Registers you as having left the island.
+  * Users with sudo access can add a userID as an argument to force users out of the visitorlist.
 * `$time`: Displays the amount of time you have been on the island.
 
 ### Item Module:
