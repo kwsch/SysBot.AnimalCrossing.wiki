@@ -57,6 +57,9 @@ In the 2020 Halloween update, ACNH has been patched to prevent undroppable items
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and not supported.
 
+**I am getting an error like `Specified argument was out of the range of valid values. Parameter name: _1` or `Specified argument was out of the range of valid values. Parameter name: size`**
+You're attempting to send multiple commands to your switch at once, and the response is corrupted. Ensure you're only running one program interfacing with your switch at any given time and you don't try to run functions that fetch data from your switch such as `$getcoordinates` while the bot is booting up.
+
 ## I have read all of this, but nothing is working.  
 Make sure you have read the wiki thoroughly. Also make sure you have rebooted your Switch.  
 If these still don't resolve your issue, come to the ALM Discord linked on the repository.
