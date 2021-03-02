@@ -29,7 +29,7 @@ Discord.json:
 * **Offset**: Inventory offset. Leave this at 0 if you wish to have your offset determined dynamically.
   * If you want to manually add your offset:
     * For the current version (v1.8.0) the offset should be `2900034864` if you have one player profile on your island.  
-    * If you have more than one player profile, use this formula to determine the offset: ``2900034864 + (1106856 * (number of profiles on your island - 1))``
+    * If you have more than one player profile, use this formula to determine the offset: ``2900034864 + (1106856 * (number of profiles on your island - 1))``. This formula only works for the **first** profile.
 * **ProfileCount**: Amount of human profiles that are on your island.
   * Used to dynamically determine the right inventory offset; only used if `Offset` is left at 0.
 * **RequireValidInventoryMetadata**: Whether or not the inventory offset needs to be valid. 
