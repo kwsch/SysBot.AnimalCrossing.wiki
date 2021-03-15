@@ -19,7 +19,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ## Config
 When `SysBot.AnimalCrossing.exe` is run for the first time, a template `config.json` and `discord.json` will be created in the same folder. They will look as follows:  
 Config.json:  
-![Template config.json](https://i.imgur.com/72VXnbG.png)  
+![Template config.json](https://i.imgur.com/FM6n6RQ.png)  
 Discord.json:  
 ![Template discord.json](https://i.imgur.com/RHmWMuj.png)
 
@@ -39,6 +39,10 @@ Discord.json:
 * **MaxVisitorCount**: The max amount of visitors that can be on your island at once. 
   * Only counts people who used `$join`.
 * **DropConfig**: A subsection of the config file for dropping related settings.
+  * **Mode**: Which dropping method to use.
+    * 0: Legacy, drops items that can normally be dropped.
+    * 1: New, drops items by overwriting right before attempting to drop a droppable-only item.
+  * **SkipDropCheck**: Whether or not to skip checking if the supplied items are normally droppable.
   * **AutoClean**: Indicates whether or not the items surrounding the player character should be picked up while idle. 
     * This may cause furniture close to the player character to be picked up when alone on the island.
   * **NoActivitySeconds**: The time in seconds before the bot autocleans if enabled.
@@ -117,6 +121,6 @@ Discord.json:
 ### Examples
 For comparison, here's what my `config.json` and `discord.json` looks like after filling out all the fields:    
 Config.json:  
-![Example config.json](https://i.imgur.com/7YqQbxU.png)  
+![Example config.json](https://i.imgur.com/Zsmr0z1.png)  
 Discord.json:  
 ![Example discord.json](https://i.imgur.com/OWVdqk2.png)
