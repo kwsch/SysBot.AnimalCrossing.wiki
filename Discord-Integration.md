@@ -28,7 +28,7 @@ Discord.json:
 * **SkipConsoleBotCreation**: Boolean indicating whether or not your bot will try to connect to a Switch, mostly for testing purposes for features that don't require a Switch to be connected
 * **Offset**: Inventory offset. Leave this at 0 if you wish to have your offset determined dynamically.
   * If you want to manually add your offset:
-    * For the current version (v1.9.0) the offset should be `2925656128` if you have one player profile on your island.  
+    * For the current version (v1.10.0) the offset should be `2925656128` if you have one player profile on your island.  
     * If you have more than one player profile, use this formula to determine the offset: ``2925656128 + (1107200 * (number of profiles on your island - 1))``. 
       * This formula only works for playing on the **first** profile.
 * **ProfileCount**: Amount of human profiles that are on your island.
