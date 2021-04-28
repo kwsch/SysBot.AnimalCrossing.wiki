@@ -11,9 +11,6 @@ Please ensure that you have the game and opened it.
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! 
 * To update to the latest commit, either clone the repo and build the solution or use [this visual guide](https://imgur.com/a/RW4hvQV) to download the latest commit prebuilt.
 
-**I am using sys-botbase version 1.3, 1.4, or 1.5, and I am having connection errors.**  
-The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions cause various issues. Remember to restart your Switch after installing a sysmodule. If you still have problems with Wi-Fi connection dropping, consider switching to [USB-Botbase](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/USB-Botbase-Setup).
-
 **I am unable to connect.**  
 **I instantly get a crash every time I try to connect or start a bot.**  
 I get an error about ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
@@ -35,10 +32,11 @@ Close the bot and restart it.
 **I am getting error messages such as "The server responded with error 403: Forbidden".**  
 Your bot is lacking permissions it needs to properly operate. You need to either set its permissions or re-invite your bot with the correct permissions. Review the [Discord Integration](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Integration) page.
 
-
-
-**The logs say my bot connected successfully, but the character is not moving at all.**  
+**The logs say my bot connected successfully, but the character is not moving at all.** 
 Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or USB-Botbase and restart your Switch.
+
+**I am using sys-botbase version earlier than 1.8.**  
+If you are on the latest version of Atmosphère, you need to have [sys-botbase version 1.8.](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#general-usage). Previous versions will connect but not accept any commands.
 
 **I am getting an error like ``Inventory read from 2906423256 (0xAD3C7FD8) does not appear to be valid.``**  
 **The bot says it's injecting on `patch revision` and nothing appears in my inventory.**  
