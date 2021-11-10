@@ -35,7 +35,7 @@ Your bot is lacking permissions it needs to properly operate. You need to either
 **The logs say my bot connected successfully, but the character is not moving at all.** 
 Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or USB-Botbase and restart your Switch.
 
-**I am getting an error like ``Inventory read from 2906423256 (0xAD3C7FD8) does not appear to be valid.``**  
+**I am getting an error like ``Inventory read from 2943407840 (0xAF70D6E0) does not appear to be valid.``**  
 **The bot says it's injecting on `patch revision` and nothing appears in my inventory.**  
 [Refer to NHSE's wiki on offset calculation.](https://github.com/kwsch/NHSE/wiki/RAM-Editing-&-Item-Injection)
 
