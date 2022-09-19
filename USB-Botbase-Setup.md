@@ -3,9 +3,9 @@ USB-Botbase can be used instead of sys-botbase if you are having trouble maintai
 ## Setup  
 To use USB-Botbase:
 
-1. Download [USB-Botbase](https://yip.su/2RtrP8).
-1. Download and use [Zadig](https://yip.su/2RtrP8) to install the libusbK driver for your Switch.
-1. Download and install [libusb filters](https://yip.su/2RtrP8).
+1. Download [USB-Botbase](https://github.com/fishguy6564/USB-Botbase).
+1. Download and use [Zadig](http://www.unitrunker.com/zadig.html) to install the libusbK driver for your Switch.
+1. Download and install [libusb filters](http://www.mediafire.com/file/wdx5lu4c37sm1cv/libusb-win32-devel-filter-1.2.6.0.exe/file).
 1. Copy the contents of the extracted USB-Botbase folder to the root of your SD card.
 1. Reboot to payload, boot back into Atmosphere, then connect your Switch via a USB cable to your computer.
 1. Open Zadig, click on "Options" -> "List all devices".
