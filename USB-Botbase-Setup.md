@@ -11,6 +11,6 @@ To use USB-Botbase:
 1. Open Zadig, click on "Options" -> "List all devices".
 1. Select "Nintendo Switch", choose libusbK, click "Replace/Reinstall". Your driver should now be libusbK instead of WinUSB.
 1. Open the libusb filter wizard, click "Install a device filter", select your Nintendo Switch.
-1. On your computer, go to ``Start > Device Manager``, scroll down until you see ``libusbK Devices``, right click your device, select ``Properties``, and make note of your USB port without the leading zeroes. This should be added to the configuration when setting up a bot.
+1. On your computer, go to ``Start > Device Manager``, scroll down until you see ``libusbK Devices``, right click your device, select ``Properties``, and make note of your USB port without the leading zeroes. This should replace the ``Port`` key inside your config when setting up a bot.
 
 Note: If you are only using USB-Botbase instead of sys-botbase, it is recommended to remove ldn_mitm. This sys-module is unnecessary since it is for Wi-Fi communications.
